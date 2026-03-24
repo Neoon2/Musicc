@@ -1,0 +1,1613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    background: #000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #ff4757, #8b0000);
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.4), rgba(139, 0, 0, 0.4)),
+                radial-gradient(circle at 20% 80%, rgba(255, 107, 107, 0.3), transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 71, 87, 0.3), transparent 50%),
+                url('img/cupofjoe.webp') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 60px;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 107, 107, 0.1), transparent);
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.band-logo {
+    position: relative;
+}
+
+.logo-text {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 10rem;
+    background: linear-gradient(45deg, #fff, #ff6b6b, #fff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(255, 107, 107, 0.5);
+    letter-spacing: 10px;
+    line-height: 0.9;
+    animation: textGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes textGlow {
+    from {
+        filter: drop-shadow(0 0 20px rgba(255, 107, 107, 0.5));
+    }
+    to {
+        filter: drop-shadow(0 0 40px rgba(255, 107, 107, 0.8));
+    }
+}
+
+/* Tour Dates Section */
+.tour-dates {
+    background: linear-gradient(135deg, rgba(139, 0, 0, 0.95), rgba(74, 26, 26, 0.95)),
+                radial-gradient(circle at 30% 70%, rgba(255, 107, 107, 0.2), transparent 60%),
+                radial-gradient(circle at 70% 30%, rgba(255, 71, 87, 0.2), transparent 60%),
+                url('https://picsum.photos/seed/cupofjoe-band-dark/1920/1080.jpg') center/cover no-repeat;
+    padding: 100px 20px;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.tour-dates::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+    animation: shimmer 4s infinite;
+}
+
+.tour-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+    position: relative;
+    z-index: 2;
+}
+
+.tour-card-left, .tour-card-right {
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(139, 0, 0, 0.3));
+    padding: 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    transition: all 0.4s ease;
+    animation: fadeInScale 1s ease-out;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.tour-card-left:hover, .tour-card-right:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 80px rgba(255, 107, 107, 0.3);
+    border-color: rgba(255, 107, 107, 0.3);
+}
+
+.tour-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 5rem;
+    background: linear-gradient(45deg, #fff, #ff6b6b, #ff4757);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 30px rgba(255, 107, 107, 0.5);
+    animation: textGlow 3s ease-in-out infinite alternate;
+}
+
+.tour-subtitle {
+    font-size: 1.3rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 40px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.tour-cities {
+    display: grid;
+    gap: 20px;
+}
+
+.city {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3rem;
+    background: linear-gradient(90deg, #fff, rgba(255, 255, 255, 0.7));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding: 15px 0;
+    border-bottom: 2px solid rgba(255, 107, 107, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.city::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b6b, #ff4757);
+    transition: width 0.3s ease;
+}
+
+.city:hover {
+    transform: translateX(10px);
+    color: #ff6b6b;
+}
+
+.city:hover::before {
+    width: 100%;
+}
+
+.tour-dates-list {
+    display: grid;
+    gap: 25px;
+}
+
+.tour-date-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 107, 107, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tour-date-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: linear-gradient(90deg, rgba(255, 107, 107, 0.1), transparent);
+    transition: width 0.3s ease;
+}
+
+.tour-date-item:hover::before {
+    width: 100%;
+}
+
+.tour-date-item:hover {
+    transform: translateX(5px);
+    padding-left: 20px;
+}
+
+.date-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.city-name {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #fff, #ff6b6b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.tour-date-item:hover .city-name {
+    transform: scale(1.05);
+}
+
+.date {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.tickets-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ff4757);
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.tickets-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.tickets-btn:hover::before {
+    left: 100%;
+}
+
+.tickets-btn:hover {
+    background: linear-gradient(45deg, #ff4757, #ff3742);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.5);
+}
+
+.tickets-btn:active {
+    transform: translateY(-1px) scale(1.02);
+}
+
+/* Responsive Design */
+/* Ultra-wide screens (2560px and above) */
+@media (min-width: 2560px) {
+    .nav-container {
+        max-width: 1600px;
+    }
+    
+    .hero {
+        height: 100vh;
+    }
+    
+    .logo-text {
+        font-size: 12rem;
+        letter-spacing: 12px;
+    }
+    
+    .tour-container {
+        max-width: 1600px;
+        gap: 80px;
+    }
+    
+    .tour-card-left, .tour-card-right {
+        padding: 60px;
+    }
+    
+    .tour-title {
+        font-size: 6rem;
+    }
+    
+    .city {
+        font-size: 3.5rem;
+    }
+    
+    .city-name {
+        font-size: 3rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+    }
+    
+    .booking-card {
+        min-height: 400px;
+    }
+    
+    .booking-card img {
+        height: 250px;
+    }
+    
+    .card-content h3 {
+        font-size: 3rem;
+    }
+}
+
+/* Large desktops (1920px - 2559px) */
+@media (min-width: 1920px) and (max-width: 2559px) {
+    .nav-container {
+        max-width: 1400px;
+    }
+    
+    .logo-text {
+        font-size: 11rem;
+        letter-spacing: 11px;
+    }
+    
+    .tour-container {
+        max-width: 1400px;
+        gap: 70px;
+    }
+    
+    .tour-title {
+        font-size: 5.5rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+    }
+    
+    .booking-card img {
+        height: 220px;
+    }
+}
+
+/* Desktops (1440px - 1919px) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+    .nav-container {
+        max-width: 1200px;
+    }
+    
+    .logo-text {
+        font-size: 9rem;
+        letter-spacing: 9px;
+    }
+    
+    .tour-container {
+        gap: 60px;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Laptops (1200px - 1439px) */
+@media (min-width: 1200px) and (max-width: 1439px) {
+    .nav-container {
+        max-width: 1100px;
+    }
+    
+    .logo-text {
+        font-size: 8rem;
+        letter-spacing: 8px;
+    }
+    
+    .tour-container {
+        gap: 50px;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Tablets landscape (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .nav-container {
+        max-width: 950px;
+    }
+    
+    .nav-menu {
+        gap: 20px;
+    }
+    
+    .logo-text {
+        font-size: 6rem;
+        letter-spacing: 6px;
+    }
+    
+    .tour-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        max-width: 800px;
+    }
+    
+    .tour-title {
+        font-size: 4rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .booking-card img {
+        height: 180px;
+    }
+    
+    .card-content h3 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Tablets portrait (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 15px;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .hero {
+        height: 80vh;
+    }
+    
+    .logo-text {
+        font-size: 5rem;
+        letter-spacing: 5px;
+    }
+    
+    .tour-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .tour-card-left, .tour-card-right {
+        padding: 40px 30px;
+    }
+    
+    .tour-title {
+        font-size: 3.5rem;
+    }
+    
+    .city {
+        font-size: 2.5rem;
+    }
+    
+    .city-name {
+        font-size: 2rem;
+    }
+    
+    .tour-date-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .tickets-btn {
+        width: 100%;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .booking-card img {
+        height: 160px;
+    }
+    
+    .card-content {
+        padding: 25px;
+    }
+    
+    .card-content h3 {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile landscape (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 15px;
+    }
+    
+    .nav-menu {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 12px;
+    }
+    
+    .hero {
+        height: 70vh;
+    }
+    
+    .logo-text {
+        font-size: 4rem;
+        letter-spacing: 4px;
+    }
+    
+    .tour-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .tour-card-left, .tour-card-right {
+        padding: 30px 20px;
+    }
+    
+    .tour-title {
+        font-size: 3rem;
+    }
+    
+    .city {
+        font-size: 2.2rem;
+    }
+    
+    .city-name {
+        font-size: 1.8rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .booking-card img {
+        height: 200px;
+    }
+    
+    .card-content h3 {
+        font-size: 2.5rem;
+    }
+    
+    .book-now-btn {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile portrait (480px - 575px) */
+@media (min-width: 480px) and (max-width: 575px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 10px;
+    }
+    
+    .nav-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 12px;
+        padding: 3px 0;
+    }
+    
+    .logo {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+    
+    .hero {
+        height: 60vh;
+    }
+    
+    .logo-text {
+        font-size: 3.5rem;
+        letter-spacing: 3px;
+    }
+    
+    .tour-dates {
+        padding: 60px 10px;
+    }
+    
+    .tour-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .tour-card-left, .tour-card-right {
+        padding: 25px 15px;
+    }
+    
+    .tour-title {
+        font-size: 2.8rem;
+    }
+    
+    .city {
+        font-size: 2rem;
+    }
+    
+    .city-name {
+        font-size: 1.6rem;
+    }
+    
+    .date {
+        font-size: 1rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .booking-card img {
+        height: 180px;
+    }
+    
+    .card-content {
+        padding: 20px;
+    }
+    
+    .card-content h3 {
+        font-size: 2.2rem;
+    }
+    
+    .card-content p {
+        font-size: 1rem;
+    }
+    
+    .book-now-btn {
+        padding: 10px 25px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Small mobile (320px - 479px) */
+@media (max-width: 479px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0 8px;
+    }
+    
+    .nav-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 11px;
+        padding: 2px 0;
+    }
+    
+    .logo {
+        width: 25px;
+        height: 25px;
+        font-size: 16px;
+    }
+    
+    .navbar {
+        padding: 10px 0;
+    }
+    
+    .hero {
+        height: 50vh;
+        margin-top: 50px;
+    }
+    
+    .logo-text {
+        font-size: 2.8rem;
+        letter-spacing: 2px;
+    }
+    
+    .tour-dates {
+        padding: 40px 8px;
+    }
+    
+    .tour-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .tour-card-left, .tour-card-right {
+        padding: 20px 12px;
+    }
+    
+    .tour-title {
+        font-size: 2.5rem;
+    }
+    
+    .tour-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .city {
+        font-size: 1.8rem;
+    }
+    
+    .city-name {
+        font-size: 1.4rem;
+    }
+    
+    .date {
+        font-size: 0.9rem;
+    }
+    
+    .tickets-btn {
+        padding: 10px 20px;
+        font-size: 0.8rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .booking-card img {
+        height: 160px;
+    }
+    
+    .card-content {
+        padding: 15px;
+    }
+    
+    .card-content h3 {
+        font-size: 2rem;
+    }
+    
+    .card-content p {
+        font-size: 0.9rem;
+    }
+    
+    .book-now-btn {
+        padding: 8px 20px;
+        font-size: 0.8rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .footer {
+        padding: 30px 10px 15px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .footer-logo {
+        justify-content: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.75rem;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .nav-link:hover,
+    .city:hover,
+    .tour-date-item:hover,
+    .booking-card:hover,
+    .book-now-btn:hover,
+    .tickets-btn:hover {
+        transform: none;
+    }
+    
+    .nav-link:active,
+    .city:active,
+    .tour-date-item:active,
+    .booking-card:active,
+    .book-now-btn:active,
+    .tickets-btn:active {
+        transform: scale(0.95);
+        transition: transform 0.1s ease;
+    }
+    
+    .logo:hover {
+        transform: none;
+    }
+    
+    .logo:active {
+        transform: scale(0.9);
+    }
+    
+    .tickets-btn,
+    .book-now-btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .logo {
+        box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+    }
+    
+    .tour-card-left,
+    .tour-card-right,
+    .booking-card {
+        border-width: 0.5px;
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Loading animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Add floating animation to hero section */
+.hero-content {
+    animation: fadeInUp 1.5s ease-out, float 6s ease-in-out infinite;
+}
+
+/* Enhanced scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(180deg, #1a1a1a, #000);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #ff6b6b, #8b0000);
+    border-radius: 6px;
+    border: 2px solid #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #ff4757, #6b0000);
+}
+
+/* Add smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Add selection styling */
+::selection {
+    background: rgba(255, 107, 107, 0.3);
+    color: #fff;
+}
+
+::-moz-selection {
+    background: rgba(255, 107, 107, 0.3);
+    color: #fff;
+}
+
+/* Footer Styles */
+.footer {
+    background: linear-gradient(135deg, rgba(74, 26, 26, 0.95), rgba(0, 0, 0, 0.95));
+    backdrop-filter: blur(20px);
+    padding: 60px 20px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 107, 107, 0.05), transparent);
+    animation: shimmer 4s infinite;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-section {
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-logo .logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(45deg, #fff, #f0f0f0);
+    color: #4a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.footer-logo .logo:hover {
+    transform: rotate(360deg) scale(1.1);
+    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.5);
+}
+
+.footer-logo h3 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2rem;
+    color: #fff;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+}
+
+.footer-description {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.footer-section h4 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 15px rgba(255, 107, 107, 0.5);
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-left: 15px;
+}
+
+.footer-links a::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: #ff6b6b;
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ff6b6b;
+    transform: translateX(5px);
+}
+
+.footer-links a:hover::before {
+    transform: translateX(3px);
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 8px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    display: inline-block;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.social-link:hover {
+    color: #fff;
+    background: rgba(255, 107, 107, 0.2);
+    border-color: #ff6b6b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+}
+
+.contact-info {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 15px 15px;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+    }
+    
+    .footer-logo h3 {
+        font-size: 1.5rem;
+    }
+    
+    .footer-section h4 {
+        font-size: 1.3rem;
+    }
+    
+    .social-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .social-link {
+        flex: 1;
+        min-width: 100px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+    
+    .footer-logo {
+        justify-content: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.8rem;
+    }
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.modal-content {
+    background: linear-gradient(135deg, rgba(74, 26, 26, 0.95), rgba(139, 0, 0, 0.95));
+    margin: 10% auto;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 90%;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    position: relative;
+    animation: slideIn 0.3s ease-out;
+    backdrop-filter: blur(20px);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-button {
+    color: #fff;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 1;
+}
+
+.close-button:hover {
+    color: #ff6b6b;
+    transform: rotate(90deg);
+}
+
+.modal-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3rem;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+}
+
+.modal-logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.modal-logo-text {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2rem;
+    background: linear-gradient(45deg, #fff, #ff6b6b, #fff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 5px;
+    animation: textGlow 3s ease-in-out infinite alternate;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.form-group input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #ff6b6b;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.3);
+}
+
+.signup-submit-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ff4757);
+    color: #fff;
+    border: none;
+    padding: 18px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.signup-submit-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.signup-submit-btn:hover::before {
+    left: 100%;
+}
+
+.signup-submit-btn:hover {
+    background: linear-gradient(45deg, #ff4757, #ff3742);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.5);
+}
+
+.signup-submit-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Responsive Modal */
+@media (max-width: 480px) {
+    .modal-content {
+        margin: 20% auto;
+        padding: 30px 20px;
+        width: 95%;
+    }
+    
+    .modal-title {
+        font-size: 2.5rem;
+    }
+    
+    .modal-logo-text {
+        font-size: 1.5rem;
+    }
+}
+
+/* Booking Section */
+.bookings-section {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.9), rgba(74, 26, 26, 0.9));
+    position: relative;
+    overflow: hidden;
+}
+
+.bookings-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 107, 107, 0.05), transparent);
+    animation: shimmer 4s infinite;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.section-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 60px;
+    background: linear-gradient(45deg, #fff, #ff6b6b, #ff4757);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 3px;
+    text-shadow: 0 0 30px rgba(255, 107, 107, 0.5);
+    animation: textGlow 3s ease-in-out infinite alternate;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.booking-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    animation: fadeInScale 1s ease-out;
+}
+
+.booking-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(255, 107, 107, 0.4);
+    border-color: rgba(255, 107, 107, 0.5);
+}
+
+.booking-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.booking-card:hover img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: 30px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+}
+
+.card-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.card-content p:last-of-type {
+    margin-bottom: 25px;
+    color: #ff6b6b;
+    font-weight: 600;
+}
+
+.book-now-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ff4757);
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.book-now-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.book-now-btn:hover::before {
+    left: 100%;
+}
+
+.book-now-btn:hover {
+    background: linear-gradient(45deg, #ff4757, #ff3742);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.5);
+}
+
+.book-now-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Responsive Booking Section */
+@media (max-width: 768px) {
+    .bookings-section {
+        padding: 60px 15px;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+        margin-bottom: 40px;
+    }
+    
+    .booking-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .card-content {
+        padding: 20px;
+    }
+    
+    .card-content h3 {
+        font-size: 2rem;
+    }
+    
+    .booking-card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .card-content h3 {
+        font-size: 1.8rem;
+    }
+    
+    .card-content p {
+        font-size: 1rem;
+    }
+    
+    .book-now-btn {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+}
+
+
+

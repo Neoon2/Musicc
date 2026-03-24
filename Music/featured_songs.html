@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Songs - Cup of Joe</title>
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="featured_songs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="background-container">
+        <img src="img/cupofjoe.webp" alt="Background" class="background-image">
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-container">
+        <!-- Navigation -->
+        <header class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Cup of Joe</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="featured_songs.html" class="nav-link">Featured Songs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Joewahs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="history.html" class="nav-link">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <button id="signup-btn" class="nav-signup-btn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Featured Songs Section -->
+        <section class="featured-songs">
+            <div class="container">
+                <h1 class="page-title">Featured Songs</h1>
+                
+                <!-- Album Showcase -->
+                <div class="album-showcase">
+                    <div class="album-cover-center">
+                        <img src="img/cupofjoe.webp" alt="Cup of Joe Album Cover" class="album-image-center">
+                        <div class="album-overlay-center">
+                            <button class="play-center-btn" onclick="window.location.href='album_view.html'">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Album Info -->
+                    <div class="album-info-center">
+                        <h2 class="album-title-center">Cup of Joe</h2>
+                        <p class="album-description">Featured Songs Collection</p>
+                        <div class="album-stats-center">
+                            <span class="stat-center">2 Featured Songs</span>
+                            <span class="stat-center">•</span>
+                            <span class="stat-center">2023</span>
+                        </div>
+                        
+                        <!-- Action Buttons -->
+                            <button class="shuffle-center-btn" onclick="window.location.href='album.html'">
+                                <i class="fas fa-list"></i>
+                                Full Playlist
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo">J</div>
+                        <h3>Cup of Joe</h3>
+                    </div>
+                    <p class="footer-description">
+                        Bringing you the best Filipino indie music experience. Join us on our musical journey.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="featured_songs.html">Music</a></li>
+                        <li><a href="#">Joewahs</a></li>
+                        <li><a href="history.html">History</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p class="contact-info">
+                        Email: info@cupofjoe.com<br>
+                        Phone: +63 2 123 4567<br>
+                        Manila, Philippines
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cup of Joe. All rights reserved. | Made with ❤️ for Joewahs</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

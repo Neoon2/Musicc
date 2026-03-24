@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album - Cup of Joe</title>
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="album.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="background-container">
+        <img src="img/cupofjoe.webp" alt="Background" class="background-image">
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-container">
+        <!-- Navigation -->
+        <header class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Cup of Joe</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="featured_songs.html" class="nav-link">Featured Songs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="joewahs.html" class="nav-link">Joewahs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="history.html" class="nav-link">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <button id="signup-btn" class="nav-signup-btn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Album Section -->
+        <section class="album-section">
+            <div class="container">
+                <!-- Album Header -->
+                <div class="album-header">
+                    <div class="album-cover">
+                        <img src="img/cupofjoe.webp" alt="Album Cover" class="album-image">
+                        <div class="play-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="album-info">
+                        <h1 class="album-title">Playlist</h1>
+                        <p class="artist-name">Cup of Joe</p>
+                        <div class="album-stats">
+                            <span class="stat">12 Songs</span>
+                            <span class="stat">48 Minutes</span>
+                            <span class="stat">2023</span>
+                        </div>
+                        <div class="album-actions">
+                            <button class="play-all-btn">Play All</button>
+                            <button class="shuffle-btn">Shuffle</button>
+                            <button class="favorite-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playlist Stats -->
+                <div class="playlist-stats">
+                    <div class="stats-left">
+                        <div class="stat-item">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Songs</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">48</div>
+                            <div class="stat-label">Minutes</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">2023</div>
+                            <div class="stat-label">Year</div>
+                        </div>
+                    </div>
+                    <div class="stats-right">
+                        <button class="playlist-action-btn">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </button>
+                        <button class="playlist-action-btn">
+                            <i class="fas fa-share"></i>
+                            Share
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Song List -->
+                <div class="song-list">
+                    <!-- Playlist Header -->
+                    <div class="playlist-header">
+                        <span class="number-header">#</span>
+                        <span class="title-header">Title</span>
+                        <span class="artist-header">Artist</span>
+                        <span class="duration-header">Duration</span>
+                    </div>
+                    
+                    <!-- Song Items -->
+                    <div class="song-item">
+                        <div class="song-number">1</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Multo</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:21</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">2</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Silakbo</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:25</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">3</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Tingin</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">3:58</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">4</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Estranghero</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:12</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">5</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Sinderela</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">3:45</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">6</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Ikaw Pa Rin Ang Pipiliin Ko</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:33</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">7</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Pahina</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:08</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">8</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Misteryoso</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">3:52</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">9</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Patutunguhan</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:15</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">10</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Nag Iisang Muli</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">3:38</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">11</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Mananatili</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:28</div>
+                    </div>
+
+                    <div class="song-item">
+                        <div class="song-number">12</div>
+                        <div class="song-details">
+                            <h3 class="song-name">Sagada</h3>
+                        </div>
+                        <div class="song-album">Cup of Joe</div>
+                        <div class="song-duration">4:05</div>
+                    </div>
+
+                <!-- Back Button -->
+                <div class="back-section">
+                    <button class="back-btn" onclick="window.location.href='featured_songs.html'">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Featured Songs
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo">J</div>
+                        <h3>Cup of Joe</h3>
+                    </div>
+                    <p class="footer-description">
+                        Bringing you the best Filipino indie music experience. Join us on our musical journey.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="featured_songs.html">Music</a></li>
+                        <li><a href="joewahs.html">Joewahs</a></li>
+                        <li><a href="history.html">History</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p class="contact-info">
+                        Email: info@cupofjoe.com<br>
+                        Phone: +63 2 123 4567<br>
+                        Manila, Philippines
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cup of Joe. All rights reserved. | Made with ❤️ for Joewahs</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

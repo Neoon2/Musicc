@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cup of Joe - Official Website</title>
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cup of Joe</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="featured_songs.html" class="nav-link">Featured Songs</a>
+                </li>
+                <li class="nav-item">
+                    <a href="joewahs.html" class="nav-link">Joewahs</a>
+                </li>
+                <li class="nav-item">
+                    <a href="history.html" class="nav-link">History</a>
+                </li>
+                <li class="nav-item">
+                    <button id="signup-btn" class="nav-signup-btn">
+                        <i style="font-size: 1.2rem;" class="fas fa-user"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 class="modal-title">SIGN UP!</h2>
+            <div class="modal-logo">
+                <div class="modal-logo-text">CUP OF JOE</div>
+            </div>
+            <form class="signup-form">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="signup-submit-btn">Sign Up!</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="band-logo">
+                <div class="logo-text">CUP OF JOE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Dates Section -->
+    <section class="tour-dates">
+        <div class="tour-container">
+            <div class="tour-card-left">
+                <h2 class="tour-title">SILAK BO</h2>
+                <p class="tour-subtitle">A CONCERT TOUR 2023</p>
+                <div class="tour-cities">
+                    <div class="city">MANILA</div>
+                    <div class="city">BAGUIO</div>
+                    <div class="city">DAVAO</div>
+                    <div class="city">CEBU</div>
+                </div>
+            </div>
+            <div class="tour-card-right">
+                <h2 class="tour-title">SILAK BO</h2>
+                <p class="tour-subtitle">A CONCERT TOUR 2023</p>
+                <div class="tour-dates-list">
+                    <div class="tour-date-item">
+                        <div class="date-info">
+                            <span class="city-name">MANILA</span>
+                            <span class="date">February 08 2023</span>
+                        </div>
+                        <button class="tickets-btn">GET TICKETS!</button>
+                    </div>
+                    <div class="tour-date-item">
+                        <div class="date-info">
+                            <span class="city-name">MANILA</span>
+                            <span class="date">February 08 2023</span>
+                        </div>
+                        <button class="tickets-btn">GET TICKETS!</button>
+                    </div>
+                    <div class="tour-date-item">
+                        <div class="date-info">
+                            <span class="city-name">BAGUIO</span>
+                            <span class="date">March 06 2023</span>
+                        </div>
+                        <button class="tickets-btn">GET TICKETS!</button>
+                    </div>
+                    <div class="tour-date-item">
+                        <div class="date-info">
+                            <span class="city-name">DAVAO</span>
+                            <span class="date">March 07 2023</span>
+                        </div>
+                        <button class="tickets-btn">GET TICKETS!</button>
+                    </div>
+                    <div class="tour-date-item">
+                        <div class="date-info">
+                            <span class="city-name">CEBU</span>
+                            <span class="date">March 23 2023</span>
+                        </div>
+                        <button class="tickets-btn">GET TICKETS!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="bookings-section" id="bookings">
+        <div class="container">
+            <h2 class="section-title">Upcoming Shows</h2>
+            <div class="booking-grid">
+                <div class="booking-card">
+                    <img src="img/cove.webp" alt="Venue Image">
+                    <div class="card-content">
+                        <h3>MANILA</h3>
+                        <p>February 09 2025</p>
+                        <p>6:00PM</p>
+                        <button class="book-now-btn">Book now</button>
+                    </div>
+                </div>
+                <div class="booking-card">
+                    <img src="img/cove.webp" alt="Venue Image">
+                    <div class="card-content">
+                        <h3>MANILA</h3>
+                        <p>February 09 2025</p>
+                        <p>6:00PM</p>
+                        <button class="book-now-btn">Book now</button>
+                    </div>
+                </div>
+                <div class="booking-card">
+                    <img src="img/cove.webp" alt="Venue Image">
+                    <div class="card-content">
+                        <h3>MANILA</h3>
+                        <p>February 09 2025</p>
+                        <p>6:00PM</p>
+                        <button class="book-now-btn">Book now</button>
+                    </div>
+                </div>
+                <div class="booking-card">
+                    <img src="img/cove.webp" alt="Venue Image">
+                    <div class="card-content">
+                        <h3>MANILA</h3>
+                        <p>February 09 2025</p>
+                        <p>6:00PM</p>
+                        <button class="book-now-btn">Book now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Cup of Joe</h3>
+                    </div>
+                    <p class="footer-description">
+                        Bringing you the best Filipino indie music experience. Join us on our musical journey.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="featured_songs.html">Music</a></li>
+                        <li><a href="joewahs.html">Joewahs</a></li>
+                        <li><a href="history.html">History</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p class="contact-info">
+                        Email: info@cupofjoe.com<br>
+                        Phone: +63 2 123 4567<br>
+                        Manila, Philippines
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cup of Joe. All rights reserved. | Made with ❤️ for Joewahs</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>
+    // Modal functionality
+    const modal = document.getElementById('signupModal');
+    const signupBtn = document.getElementById('signup-btn');
+    const closeBtn = document.getElementsByClassName('close-button')[0];
+
+    // Open modal when signup button is clicked
+    signupBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    });
+
+    // Close modal when close button is clicked
+    closeBtn.addEventListener('click', function() {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto'; // Restore scrolling
+    });
+
+    // Close modal when clicking outside of modal content
+    window.addEventListener('click', function(event) {
+        if (event.target == modal) {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }
+    });
+
+    // Smooth scrolling for Bookings link
+    const bookingsLink = document.getElementById('bookings-link');
+    bookingsLink.addEventListener('click', function(e) {
+        e.preventDefault();
+        const bookingsSection = document.getElementById('bookings');
+        const navHeight = document.querySelector('.navbar').offsetHeight;
+        const sectionTop = bookingsSection.offsetTop - navHeight;
+        
+        window.scrollTo({
+            top: sectionTop,
+            behavior: 'smooth'
+        });
+    });
+
+    // Handle form submission
+    const signupForm = document.querySelector('.signup-form');
+    signupForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+        
+        // Simple validation
+        if (email && password) {
+            // Create success message
+            const successMessage = document.createElement('div');
+            successMessage.style.cssText = `
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background: linear-gradient(45deg, #00b894, #00cec9);
+                color: white;
+                padding: 20px 40px;
+                border-radius: 10px;
+                font-size: 1.2rem;
+                font-weight: 600;
+                z-index: 3000;
+                box-shadow: 0 10px 30px rgba(0, 184, 148, 0.5);
+                animation: slideIn 0.3s ease-out;
+            `;
+            successMessage.textContent = 'Sign up successful! Welcome to Cup of Joe!';
+            
+            document.body.appendChild(successMessage);
+            
+            // Close modal
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            
+            // Clear form
+            signupForm.reset();
+            
+            // Remove success message after 3 seconds
+            setTimeout(() => {
+                successMessage.style.animation = 'fadeOut 0.3s ease-out';
+                setTimeout(() => {
+                    document.body.removeChild(successMessage);
+                }, 300);
+            }, 3000);
+        }
+    });
+
+    // Add fadeOut animation
+    const style = document.createElement('style');
+    style.textContent = `
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+    `;
+    document.head.appendChild(style);
+</script>
+</html>
